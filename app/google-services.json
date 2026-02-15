@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "556164516545",
+    "project_id": "notechain-b72c3",
+    "storage_bucket": "notechain-b72c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556164516545:android:9db4df313d152107336240",
+        "android_client_info": {
+          "package_name": "com.notechain"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "556164516545-qjsg93fcotdotj0i921e22dk153v714a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.notechain",
+            "certificate_hash": "0f860de19eba5645d21c789ad41539d6c8787319"
+          }
+        },
+        {
+          "client_id": "556164516545-lenovps48541btq18avs50iks3gnhmfl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSqww6LfluSzAV4XqCYHbfOdkOkxSCnCU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "556164516545-cgjtt2jl8b2f08h2hmlbsmnagkhstr5k.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

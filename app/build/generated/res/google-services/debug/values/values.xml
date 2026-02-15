@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="default_web_client_id" translatable="false">556164516545-lenovps48541btq18avs50iks3gnhmfl.apps.googleusercontent.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">556164516545</string>
+    <string name="google_api_key" translatable="false">AIzaSyBSqww6LfluSzAV4XqCYHbfOdkOkxSCnCU</string>
+    <string name="google_app_id" translatable="false">1:556164516545:android:9db4df313d152107336240</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBSqww6LfluSzAV4XqCYHbfOdkOkxSCnCU</string>
+    <string name="google_storage_bucket" translatable="false">notechain-b72c3.firebasestorage.app</string>
+    <string name="project_id" translatable="false">notechain-b72c3</string>
+</resources>
